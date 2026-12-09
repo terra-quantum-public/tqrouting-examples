@@ -44,7 +44,7 @@ TQrouting is published on Terra Quantum's package index, and `requirements.txt`
 already points pip there. To install the SDK by hand:
 
 ```bash
-pip install "tqrouting[osrm-local]==1.1.0" --extra-index-url https://europe-python.pkg.dev/bright-primacy-486519-b9/tq-public/simple
+pip install "tqrouting[osrm-local]==1.1.1" --extra-index-url https://europe-python.pkg.dev/bright-primacy-486519-b9/tq-public/simple
 ```
 
 **Linux:** the bundled solver needs `libcurl4` and `libgomp1`. Desktop
