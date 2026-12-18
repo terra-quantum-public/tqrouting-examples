@@ -25,6 +25,14 @@ build step by step, so run them in order.
 **Browsing vs. running:** you can read the rendered notebooks and their outputs directly on GitHub, without installing TQrouting or obtaining a license key. Running notebooks locally requires the SDK, a valid license key, and internet connectivity for license verification (see [Getting started](#getting-started)).
 Running the 500-customer section of `real_world_osrm.ipynb` yourself needs Docker; its first run downloads and preprocesses the Upper Bavaria map. The solver is a time-limited heuristic, so a fresh run can give slightly different numbers from the saved outputs.
 
+## Use cases
+
+Business questions answered with TQrouting on realistic data, one folder each:
+
+| Use case | What's inside |
+|---|---|
+| [01-grocery-delivery-slots](use-cases/01-grocery-delivery-slots/) | What a delivery window costs: drivers needed for 2,000 grocery orders in London as more customers pick 1, 2 or 4 hour windows. |
+
 ## Getting started
 
 You need Python 3.11–3.14 on Linux or Windows (x86-64 with AVX2, roughly 2013
@@ -106,6 +114,7 @@ Never send your license key, passwords or tokens, real customer data, or confide
 The notebooks and data files in this repository, and the TQrouting SDK itself
 (installed from `requirements.txt`), are licensed under the
 [Terra Quantum End User License Agreement](https://terraquantum.io/content/legal/eula-tq42-tqml/)
-and require a valid license key. See [LICENSE.md](LICENSE.md). The one
-exception is `tutorials/data/bayern_instance.json`, which contains OpenStreetMap
-data and is available under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
+and require a valid license key. See [LICENSE.md](LICENSE.md). The exceptions
+are `tutorials/data/bayern_instance.json` and the files in
+`use-cases/01-grocery-delivery-slots/data/`, which contain OpenStreetMap data and
+are available under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/).
