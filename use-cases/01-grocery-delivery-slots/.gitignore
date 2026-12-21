@@ -1,0 +1,7 @@
+# Large or regenerable files stay out of git (see README)
+data/*_n2000_*.npz
+results/solutions/*
+!results/solutions/d1_s0.0_w0_t600.json
+!results/solutions/d1_s1.0_w4_t600.json
+!results/solutions/d1_s1.0_w1_t600.json
+.pytest_cache/
